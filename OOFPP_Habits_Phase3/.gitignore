@@ -1,0 +1,14 @@
+# virtual env
+.venv/
+
+# python caches
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# local databases / artifacts
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
